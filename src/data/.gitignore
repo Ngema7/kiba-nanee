@@ -1,21 +1,4 @@
-# Dependencies
-node_modules
-
-# Build output
-dist
-dist-ssr
-
-# Environment files
+node_modules/
+dist/
 .env
-.env.*
-!.env.example
-
-# Logs
-*.log
-npm-debug.log*
-
-# Mac / editor files
-.DS_Store
-.vscode/*
-!.vscode/extensions.json
-.idea
+.env.local
