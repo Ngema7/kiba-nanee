@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-padding-top: 72px; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body { @apply bg-ivory font-sans text-charcoal antialiased overflow-x-hidden; font-size: 16px; line-height: 1.7;
+         padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+  @screen lg { body { padding-bottom: 0; } }
+  h1, h2, h3 { @apply font-serif font-normal; line-height: 1.12; }
+  h1 { font-size: clamp(2.4rem, 9.5vw, 5.6rem); }
+  h2 { font-size: clamp(2rem, 7vw, 3.6rem); }
+  :focus-visible { outline: 2px solid #A78358; outline-offset: 3px; }
+}
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1180px] px-[22px] md:px-10; }
+  .section { @apply py-[72px] md:py-[110px]; }
+  .label { @apply text-sm tracking-wide text-bronze; }
+  .field { @apply min-h-[48px] w-full border-b border-charcoal/30 bg-transparent py-2 text-base outline-none transition-colors focus:border-bronze; }
+  .menu-panel { clip-path: inset(0 0 100% 0); visibility: hidden; }
+}
